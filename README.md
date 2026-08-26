@@ -10,12 +10,12 @@ Tracking begins **2026-07-08**, the day this exact posting format
 (Cheat Sheet + Dinger Dandies + morning Scorecard) launched. Earlier
 days are not backfilled or reconstructed.
 
-## Season so far (as of 2026-08-25 14:20 UTC)
+## Season so far (as of 2026-08-26 14:20 UTC)
 
 - **Moneylines (Cheat Sheet):** 56-58 · -5.25u
 - **HR props (Dinger Dandies):** 5-36 · -21.97u — its own ledger,
   never blended with the moneyline record
-- **H+R+RBI unders (Quiet Nights):** 86-86 · +0.15u — posted since 2026-07-11, its own ledger
+- **H+R+RBI unders (Quiet Nights):** 91-87 · +4.04u — posted since 2026-07-11, its own ledger
 
 ## Columns in `ledger.csv`
 
