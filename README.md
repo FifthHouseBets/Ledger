@@ -12,8 +12,9 @@ the earlier products are retired but their records stay here permanently.
 Tracking begins **2026-07-08**, the day the first posting format
 launched. Earlier days are not backfilled or reconstructed.
 
-## By product (as of 2026-09-10 14:20 UTC)
+## By product (as of 2026-09-11 02:17 UTC)
 
+- **SATNAV** (MLB moneylines, the whole board): 1-2 · -1.20u — posted since 2026-09-10, its own ledger, never blended
 - **Cheat Sheet** (moneylines): 56-58 · -5.25u — posted since 2026-07-08, its own ledger, never blended
 - **Dinger Dandies** (home run props): 5-36 · -21.97u — posted since 2026-07-08, its own ledger, never blended
 - **Home Dingers** (home run props): 9-15 · +17.13u — posted since 2026-08-12, its own ledger, never blended

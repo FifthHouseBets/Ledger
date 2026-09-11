@@ -478,3 +478,6 @@ date,stream,market,selection,entry_odds,entry_book,posted_odds,posted_book,resul
 2026-09-09,Home Dingers,HR,Jackson Chourio,390.0,,,,WIN,3.9,,-2.53
 2026-09-09,Quiet Nights,UNDER,Graham Pauley,122.0,SOLA:hrr1,,,LOSS,-1.0,,-2.26
 2026-09-09,Quiet Nights,UNDER,Rece Hinds,-176.0,SOLA:hrr2,,,WIN,0.57,,-4.62
+2026-09-10,SATNAV,ML,Philadelphia Phillies,-178.0,Pinnacle,-181.0,Pinnacle,LOSS,-1.0,0.38,-0.97
+2026-09-10,SATNAV,ML,Seattle Mariners,-125.0,Pinnacle,-122.0,Pinnacle,WIN,0.8,-3.63,-4.61
+2026-09-10,SATNAV,ML,Tampa Bay Rays,106.0,Pinnacle,100.0,Pinnacle,LOSS,-1.0,-0.92,-1.84
