@@ -3,14 +3,14 @@
 ledger.csv lists every pick posted on X by [@FifthHouseBets](https://x.com/FifthHouseBets),
 with its result and a link to the tweet it went out on.
 
-## Records by sport (as of 2026-12-30 2:03 PM CT)
+## Records by sport (as of 2026-12-31 9:20 AM CT)
 
-- NFL: 142-144-5, +20.96u
-  - 5HB card: 135-127-4, +17.01u
+- NFL: 142-144-5, +20.96u (2 pending)
+  - 5HB card: 135-127-4, +17.01u (2 pending)
   - TD Launchpad: 7-17-1, +3.95u
-- CFB: 41-43-0, -7.25u (1 pending)
-- NBA: 90-69-3, +16.02u (6 pending)
-- NHL: 79-43-0, +0.31u (3 pending)
+- CFB: 41-44-0, -8.25u
+- NBA: 91-74-3, +11.92u (8 pending)
+- NHL: 80-45-0, -1.07u (4 pending)
 - MLB: 318-328-64, -9.72u
   - Cheat Sheet: 56-58-10, -5.25u
   - Dinger Dandies: 5-36-4, -21.97u
@@ -18,7 +18,7 @@ with its result and a link to the tweet it went out on.
   - Home Dingers: 9-15-1, +17.13u
   - SATNAV: 128-97-6, -5.16u
 
-All posted picks: 670-627-72, +20.32u. 10 posted picks are still pending and not counted.
+All posted picks: 672-635-72, +13.84u. 14 posted picks are still pending and not counted.
 
 ## Columns in ledger.csv
 
